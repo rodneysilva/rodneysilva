@@ -43,7 +43,7 @@ Plataforma sem fins lucrativos de economia circular e ajuda mútua, com moeda so
 
 **Tecnologias:** C#, .NET 10, React, TypeScript, MongoDB e Solidity.
 
-🌐 **Site do projeto:** [revoa.me](https://revoa.me)
+🌐 **Site do projeto:** [revoa.org](https://revoa.org)
 
 ---
 
